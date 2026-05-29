@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Surana | AI Enthusiast, Backend Developer & Data Engineer</title>
+    <meta name="description" content="Portfolio of Lucky Surana, a Computer Science student specializing in AI Agents, Backend Development, Data Pipelines, and Workflow Automation. Explore projects like the Microtrend Detection Engine.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background Blobs -->
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
+    <div class="ambient-blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header id="header" class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-bracket">&lt;</span>LS<span class="logo-bracket">/&gt;</span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#chatbot" class="nav-link">AI Twin</a>
+                <a href="#contact" class="nav-link nav-btn">Contact Me</a>
+            </nav>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button id="mobile-toggle" class="mobile-btn" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-sec">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="badge active-badge"><span class="pulse-dot"></span> Open for Opportunities</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Lucky Surana</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typewriter" id="typewriter-text">AI Enthusiast</span>
+                    </h2>
+                    <p class="hero-desc">
+                        Computer Science student building next-generation AI agents, scalable backend services, and real-time streaming data pipelines. Focused on automation that drives tangible real-world outcomes.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#chatbot" class="btn btn-secondary">Chat with AI Twin</a>
+                        <a href="mailto:luckysuranasahada@gmail.com" class="btn btn-outline"><i class="fa-regular fa-envelope"></i> Quick Mail</a>
+                    </div>
+                    <div class="hero-socials">
+                        <span class="social-label">Connect:</span>
+                        <a href="https://linkedin.com/in/lucky-surana-6405292ab" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/luckysurana2005" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://leetcode.com/u/luckysurana2005/" target="_blank" rel="noopener noreferrer" class="social-icon" title="LeetCode">
+                            <i class="fa-solid fa-code" style="color: #FFA116;"></i>
+                        </a>
+                        <a href="https://geeksforgeeks.org/profile/luckysuray7dh" target="_blank" rel="noopener noreferrer" class="social-icon" title="GeeksforGeeks">
+                            <i class="fa-solid fa-graduation-cap" style="color: #2F8D46;"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <!-- Interactive Tech Sphere Graphic -->
+                    <div class="tech-sphere">
+                        <div class="sphere-core"></div>
+                        <div class="sphere-orbit orbit-1">
+                            <span class="orbit-icon" title="Python"><i class="fa-brands fa-python"></i></span>
+                        </div>
+                        <div class="sphere-orbit orbit-2">
+                            <span class="orbit-icon" title="AWS"><i class="fa-brands fa-aws"></i></span>
+                        </div>
+                        <div class="sphere-orbit orbit-3">
+                            <span class="orbit-icon" title="React"><i class="fa-brands fa-react"></i></span>
+                        </div>
+                        <div class="sphere-orbit orbit-4">
+                            <span class="orbit-icon" title="Node.js"><i class="fa-brands fa-node-js"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section with Terminal CLI -->
+        <section id="about" class="about-sec">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <h3>Fusing Code, Intelligence, & Automation</h3>
+                        <p class="about-p">
+                            Currently pursuing my <strong>B.Tech in Computer Science Engineering</strong> at <strong>Parul University</strong> (2023 - 2027), I maintain a CGPA of <strong>7.16</strong>. My focus centers on making systems smarter, faster, and more autonomous.
+                        </p>
+                        <p class="about-p">
+                            I thrive on building AI-powered applications, automating business workflows, and engineering robust, scalable backend infrastructures. Whether designing data streaming pipelines with Kafka and Spark, or deploying containerized microservices in the cloud, I aim for architectural excellence and clean execution.
+                        </p>
+                        
+                        <div class="interests-container">
+                            <h4>Areas of Interest</h4>
+                            <div class="interests-tags">
+                                <span class="interest-tag"><i class="fa-solid fa-robot"></i> Agentic AI Systems</span>
+                                <span class="interest-tag"><i class="fa-solid fa-arrows-spin"></i> Workflow Automation</span>
+                                <span class="interest-tag"><i class="fa-solid fa-cloud"></i> Cloud Computing</span>
+                                <span class="interest-tag"><i class="fa-solid fa-chart-line"></i> Real-Time Data Ingestion</span>
+                                <span class="interest-tag"><i class="fa-solid fa-network-wired"></i> Computer Networks</span>
+                            </div>
+                        </div>
+
+                        <div class="education-cards">
+                            <div class="edu-card">
+                                <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+                                <div class="edu-details">
+                                    <span class="edu-date">Aug 2023 – May 2027</span>
+                                    <h5>B.Tech in Computer Science Engineering</h5>
+                                    <p class="edu-inst">Parul University, Vadodara, Gujarat</p>
+                                    <span class="edu-gpa">CGPA: 7.16</span>
+                                </div>
+                            </div>
+                            <div class="edu-card">
+                                <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                                <div class="edu-details">
+                                    <span class="edu-date">2022 – 2023</span>
+                                    <h5>Higher Secondary Certificate (12th)</h5>
+                                    <p class="edu-inst">Somila International School, Rajasthan</p>
+                                    <span class="edu-gpa">Percentage: 62%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Terminal Emulator Mockup -->
+                    <div class="terminal-container">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="terminal-title">lucky@surana-cli:~</div>
+                            <div class="terminal-actions">
+                                <button id="terminal-reset" title="Reset CLI"><i class="fa-solid fa-rotate-left"></i></button>
+                            </div>
+                        </div>
+                        <div class="terminal-body" id="terminal-screen">
+                            <div class="terminal-line text-mute">Welcome to Lucky Surana's Interactive Command Line.</div>
+                            <div class="terminal-line text-mute">Type 'help' to see list of commands, or click them below.</div>
+                            <br>
+                            <div class="terminal-line">
+                                <span class="terminal-prompt">lucky@surana-cli:~$</span>
+                                <span class="terminal-input">cat welcome.txt</span>
+                            </div>
+                            <div class="terminal-output">
+                                Dev environment initialized. Specializations: [Backend Systems, AI Agents, Streaming Pipelines]
+                            </div>
+                            <!-- Dynamic history outputs injected here -->
+                        </div>
+                        <div class="terminal-footer">
+                            <div class="terminal-input-row">
+                                <span class="terminal-prompt-active">lucky@surana-cli:~$</span>
+                                <input type="text" id="terminal-text-input" placeholder="Type a command..." autocomplete="off" spellcheck="false">
+                            </div>
+                            <div class="terminal-suggestions">
+                                <span class="suggest-btn" data-cmd="about">about</span>
+                                <span class="suggest-btn" data-cmd="skills">skills</span>
+                                <span class="suggest-btn" data-cmd="education">education</span>
+                                <span class="suggest-btn" data-cmd="projects">projects</span>
+                                <span class="suggest-btn" data-cmd="contact">contact</span>
+                                <span class="suggest-btn" data-cmd="help">help</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-sec">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">What I Work With</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                </div>
+
+                <div class="skills-filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Skills</button>
+                    <button class="filter-btn" data-filter="languages">Languages & Core</button>
+                    <button class="filter-btn" data-filter="ai">AI & GenAI</button>
+                    <button class="filter-btn" data-filter="backend">Backend & Cloud</button>
+                    <button class="filter-btn" data-filter="streaming">Data & Streaming</button>
+                    <button class="filter-btn" data-filter="networks">Networks & Concepts</button>
+                </div>
+
+                <div class="skills-grid" id="skills-container">
+                    <!-- Languages -->
+                    <div class="skill-card" data-category="languages">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-python skill-icon py-color"></i>
+                            <h4>Python</h4>
+                        </div>
+                        <p class="skill-desc">Primary language for data manipulation, automation workflows, and AI integration scripts.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                    </div>
+                    
+                    <div class="skill-card" data-category="languages">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-database skill-icon sql-color"></i>
+                            <h4>SQL</h4>
+                        </div>
+                        <p class="skill-desc">Relational database query authoring, tuning, schema design, and transactional normalization.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                    </div>
+
+                    <!-- AI & GenAI -->
+                    <div class="skill-card" data-category="ai">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-robot skill-icon ai-color"></i>
+                            <h4>AI Agents & Prompt Engineering</h4>
+                        </div>
+                        <p class="skill-desc">Designing multi-agent frameworks, task delegation systems, and optimized system instruction prompting.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="ai">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-brain skill-icon rag-color"></i>
+                            <h4>RAG (Retrieval Augmented Gen)</h4>
+                        </div>
+                        <p class="skill-desc">Conceptual knowledge of connecting Large Language Models to local knowledge bases for contextual accuracy.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="ai">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-bolt skill-icon gemini-color"></i>
+                            <h4>Gemini & REST APIs</h4>
+                        </div>
+                        <p class="skill-desc">Integrating LLMs via HTTP APIs, constructing payload chains, and parsing dynamic structured JSON outputs.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+                    </div>
+
+                    <!-- Backend & Cloud -->
+                    <div class="skill-card" data-category="backend">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-node-js skill-icon node-color"></i>
+                            <h4>Node.js & Express.js</h4>
+                        </div>
+                        <p class="skill-desc">Building fast, non-blocking network services, event-driven web routes, and robust middleware systems.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="backend">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-react skill-icon react-color"></i>
+                            <h4>React.js</h4>
+                        </div>
+                        <p class="skill-desc">Developing component-based modern web interfaces, handling global/local state, and styling dashboards.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="backend">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-aws skill-icon aws-color"></i>
+                            <h4>AWS Services</h4>
+                        </div>
+                        <p class="skill-desc">Deploying application instances on EC2, storing files in S3, configure IAM security, and monitoring via CloudWatch.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="backend">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-leaf skill-icon mongo-color"></i>
+                            <h4>Databases (MongoDB & MySQL)</h4>
+                        </div>
+                        <p class="skill-desc">Managing document-oriented store design (Mongoose) and writing query scripts for SQL relational platforms.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+                    </div>
+
+                    <!-- Data & Streaming -->
+                    <div class="skill-card" data-category="streaming">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-water skill-icon kafka-color"></i>
+                            <h4>Apache Kafka</h4>
+                        </div>
+                        <p class="skill-desc">Configuring distributed event streams, producers, consumers, and cluster topics for message ingestion.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 70%;"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="streaming">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-fire-flame-curved skill-icon spark-color"></i>
+                            <h4>Spark Structured Streaming</h4>
+                        </div>
+                        <p class="skill-desc">Processing high-velocity streaming records window-by-window, computing dynamic aggregates in-flight.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 65%;"></div></div>
+                    </div>
+
+                    <!-- Networks & Concepts -->
+                    <div class="skill-card" data-category="networks">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-network-wired skill-icon net-color"></i>
+                            <h4>Computer Networks</h4>
+                        </div>
+                        <p class="skill-desc">OSI Model, TCP/IP, IP addressing/subnetting, DNS, routing/switching, firewalls, and Client-Server architecture.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="networks">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-circle-nodes skill-icon core-color"></i>
+                            <h4>Core CS Concepts</h4>
+                        </div>
+                        <p class="skill-desc">Data Structures & Algorithms, Object-Oriented Programming (OOPs), Database Management Systems, and OS fundamentals.</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+                    </div>
+                </div>
+
+                <!-- Knowledge Cards (Additional Details) -->
+                <div class="additional-knowledge-grid">
+                    <div class="knowledge-card">
+                        <div class="k-card-title">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                            <h3>Cloud Knowledge</h3>
+                        </div>
+                        <ul>
+                            <li>EC2, S3, IAM, Lambda, CloudWatch</li>
+                            <li>Scalability, High Availability & Auto Scaling</li>
+                            <li>Docker Containerization & Serverless Basics</li>
+                            <li>Infrastructure Setup and App Deployments</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="knowledge-card">
+                        <div class="k-card-title">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h3>Networks Details</h3>
+                        </div>
+                        <ul>
+                            <li>OSI & TCP/IP protocols structure</li>
+                            <li>Subnetting, CIDR representation, DHCP & DNS</li>
+                            <li>Firewalls setup and network device routing</li>
+                            <li>Secure HTTP/HTTPS client-server communication</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="projects-sec">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">My Work</span>
+                    <h2 class="section-title">Featured Project</h2>
+                </div>
+
+                <div class="featured-project-container">
+                    <div class="project-details">
+                        <div class="project-badge">Core Project</div>
+                        <h3 class="project-title">Microtrend Detection Engine</h3>
+                        <p class="project-desc">
+                            A real-time data streaming analytics platform designed to ingest, process, and output emerging trend signals from unstructured data feeds (like social mentions and market activity logs) before they go viral.
+                        </p>
+                        
+                        <div class="project-tags">
+                            <span class="p-tag">React.js</span>
+                            <span class="p-tag">Node.js</span>
+                            <span class="p-tag">MongoDB</span>
+                            <span class="p-tag">Apache Kafka</span>
+                            <span class="p-tag">Spark Streaming</span>
+                            <span class="p-tag">AWS (EC2/S3)</span>
+                        </div>
+
+                        <div class="project-points">
+                            <div class="p-point">
+                                <span class="p-point-icon"><i class="fa-solid fa-circle-check"></i></span>
+                                <span class="p-point-text"><strong>Real-time Streaming Pipelines:</strong> Built ingestion topics in Kafka and consumed them via Spark Structured Streaming to handle dynamic incoming data windows.</span>
+                            </div>
+                            <div class="p-point">
+                                <span class="p-point-icon"><i class="fa-solid fa-circle-check"></i></span>
+                                <span class="p-point-text"><strong>Intelligent Signal Filtering:</strong> Implemented mathematical filtering and parsing algorithms on data chunks to reduce background noise and focus solely on spikes.</span>
+                            </div>
+                            <div class="p-point">
+                                <span class="p-point-icon"><i class="fa-solid fa-circle-check"></i></span>
+                                <span class="p-point-text"><strong>Cloud Scaling & Infrastructure:</strong> Deployed components across EC2 instances, structured S3 data archival storage, and configured security access policies (IAM).</span>
+                            </div>
+                            <div class="p-point">
+                                <span class="p-point-icon"><i class="fa-solid fa-circle-check"></i></span>
+                                <span class="p-point-text"><strong>Visual Dashboard:</strong> Created an interactive UI mockup using React to graph data aggregates and map growing spikes over timelines.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Custom Built CSS / SVG Architecture Flowchart (Extremely Interactive) -->
+                    <div class="project-visual">
+                        <div class="visual-header">
+                            <i class="fa-solid fa-diagram-project"></i>
+                            <span>Platform Architecture Flowchart</span>
+                        </div>
+                        <div class="architecture-diagram">
+                            
+                            <!-- Source Feed Node -->
+                            <div class="diagram-node node-source">
+                                <div class="node-icon"><i class="fa-solid fa-globe"></i></div>
+                                <span>Data Feeds (APIs)</span>
+                            </div>
+                            
+                            <div class="connector-line vertical line-1">
+                                <div class="arrow-head"></div>
+                            </div>
+                            
+                            <!-- Ingestion Node -->
+                            <div class="diagram-node node-kafka">
+                                <div class="node-icon"><i class="fa-solid fa-water"></i></div>
+                                <span>Apache Kafka (Ingest)</span>
+                            </div>
+                            
+                            <div class="connector-line vertical line-2">
+                                <div class="arrow-head"></div>
+                            </div>
+                            
+                            <!-- Processing Group -->
+                            <div class="diagram-subgroup">
+                                <div class="diagram-node node-spark">
+                                    <div class="node-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                                    <span>Spark Streaming (Process)</span>
+                                </div>
+                                <div class="connector-line horizontal line-3">
+                                    <div class="arrow-head"></div>
+                                </div>
+                                <div class="diagram-node node-db">
+                                    <div class="node-icon"><i class="fa-solid fa-leaf"></i></div>
+                                    <span>MongoDB (Storage)</span>
+                                </div>
+                            </div>
+
+                            <div class="connector-line vertical line-4">
+                                <div class="arrow-head"></div>
+                            </div>
+
+                            <!-- Presentation Group -->
+                            <div class="presentation-grid">
+                                <div class="diagram-node node-ui">
+                                    <div class="node-icon"><i class="fa-brands fa-react"></i></div>
+                                    <span>React Dashboard</span>
+                                </div>
+                                <div class="diagram-node node-aws">
+                                    <div class="node-icon"><i class="fa-brands fa-aws"></i></div>
+                                    <span>AWS Infrastructure</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements Section -->
+        <section class="certifications-sec">
+            <div class="container certs-container">
+                
+                <!-- Left Side: Certifications -->
+                <div class="certs-section">
+                    <div class="section-header">
+                        <span class="section-tag">Validated Expertise</span>
+                        <h2 class="section-title">Certifications</h2>
+                    </div>
+
+                    <div class="certs-list">
+                        <!-- Cert 1 -->
+                        <div class="cert-item">
+                            <div class="cert-company-logo">
+                                <span class="logo-circle bg-tata"><i class="fa-solid fa-chart-pie"></i></span>
+                            </div>
+                            <div class="cert-details">
+                                <h5>GenAI Powered Data Analytics Job Simulation</h5>
+                                <span class="cert-org">Tata Group via Forage</span>
+                                <p class="cert-desc">Built prompt engineering queries for cleaning analytical tabular data, querying details, and summarizing insights automatically.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Cert 2 -->
+                        <div class="cert-item">
+                            <div class="cert-company-logo">
+                                <span class="logo-circle bg-ba"><i class="fa-solid fa-plane-departure"></i></span>
+                            </div>
+                            <div class="cert-details">
+                                <h5>Data Science Virtual Experience Program</h5>
+                                <span class="cert-org">British Airways via Forage</span>
+                                <p class="cert-desc">Completed predictive customer modeling tasks, performed review data sentiment analysis scraping, and built presentation analytics decks.</p>
+                            </div>
+                        </div>
+
+                        <!-- Cert 3 -->
+                        <div class="cert-item">
+                            <div class="cert-company-logo">
+                                <span class="logo-circle bg-deloitte"><i class="fa-solid fa-briefcase"></i></span>
+                            </div>
+                            <div class="cert-details">
+                                <h5>Data Analytics Job Simulation</h5>
+                                <span class="cert-org">Deloitte via Forage</span>
+                                <p class="cert-desc">Analyzed data flow architectures, built business intelligence charts dashboard drafts, and presented analytical recommendations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Achievements -->
+                <div class="achievements-section">
+                    <div class="section-header">
+                        <span class="section-tag">Beyond Coding</span>
+                        <h2 class="section-title">Achievements</h2>
+                    </div>
+
+                    <div class="achievements-list">
+                        <!-- Achievement 1 -->
+                        <div class="achieve-card">
+                            <div class="achieve-icon"><i class="fa-solid fa-trophy"></i></div>
+                            <div class="achieve-details">
+                                <h5>District Level Hockey Tournament</h5>
+                                <p>Selected and competed as an active team athlete in district hockey rounds, demonstrating rigorous stamina, prompt tactical teamwork, and sportsmanship.</p>
+                            </div>
+                        </div>
+
+                        <!-- Achievement 2 -->
+                        <div class="achieve-card">
+                            <div class="achieve-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+                            <div class="achieve-details">
+                                <h5>Winner of Prolific Orator Award</h5>
+                                <span class="achieve-location">At TILS Education</span>
+                                <p>Awarded first-place standing in public speech execution and logical presentation debates, showcasing verbal clarity, confidence, and story structuring skills.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Interactive AI Twin Section -->
+        <section id="chatbot" class="chatbot-sec">
+            <div class="container chatbot-wrapper">
+                <div class="chatbot-info">
+                    <span class="section-tag">Artificial Intelligence</span>
+                    <h2 class="section-title">Chat with Lucky's AI Twin</h2>
+                    <p class="chatbot-pitch">
+                        I built this interactive simulation to make it easy for hiring managers and recruiters to vet my credentials. The model responds based on my actual resume, projects, and academic background.
+                    </p>
+                    <div class="ai-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">Powered By:</span>
+                            <span class="spec-val">Gemini API Logic Mock</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Training:</span>
+                            <span class="spec-val">Lucky Surana's Resume Data</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Latency:</span>
+                            <span class="spec-val">&lt; 400ms</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat UI Frame -->
+                <div class="chat-widget">
+                    <div class="chat-header">
+                        <div class="chat-avatar">
+                            <i class="fa-solid fa-robot"></i>
+                            <div class="avatar-status"></div>
+                        </div>
+                        <div class="chat-title-info">
+                            <h4>Lucky AI Twin</h4>
+                            <span>Active Agent • Virtual Recruiter Assistant</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-messages" id="chat-messages-box">
+                        <!-- Welcome message -->
+                        <div class="message bot-msg">
+                            <div class="message-bubble">
+                                Hello there! I'm Lucky's AI twin, trained on his resume and portfolios details. How can I help you evaluate Lucky for your engineering team today?
+                            </div>
+                            <span class="message-time">Just Now</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Chat suggestions chips -->
+                    <div class="chat-suggested-prompts">
+                        <button class="chat-chip" data-question="What makes Lucky a great candidate?">Why hire Lucky?</button>
+                        <button class="chat-chip" data-question="Tell me more about the Microtrend Detection project.">Explain the Trend Project</button>
+                        <button class="chat-chip" data-question="What AWS services does Lucky know?">AWS Competencies</button>
+                        <button class="chat-chip" data-question="What certifications does Lucky have?">List Certifications</button>
+                    </div>
+
+                    <div class="chat-input-area">
+                        <input type="text" id="chat-user-input" placeholder="Ask a question about Lucky..." autocomplete="off">
+                        <button id="chat-send-btn" aria-label="Send message"><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-sec">
+            <div class="container">
+                <div class="section-header center-align">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-desc max-w-600">
+                        Have a backend developer role, workflow automation project, or query? Fill out the form or reach out directly via channels below.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info-panel">
+                        
+                        <!-- Contact Card 1 -->
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <div class="info-details">
+                                <span>Email Me</span>
+                                <a href="mailto:luckysuranasahada@gmail.com">luckysuranasahada@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Contact Card 2 -->
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-details">
+                                <span>Call Me</span>
+                                <a href="tel:+919001316399">+91 90013 16399</a>
+                            </div>
+                        </div>
+
+                        <!-- Contact Card 3 -->
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-details">
+                                <span>Location</span>
+                                <p>Vadodara, Gujarat, India</p>
+                            </div>
+                        </div>
+
+                        <div class="quick-connect-socials">
+                            <h4>Find me on professional platforms</h4>
+                            <div class="social-btn-group">
+                                <a href="https://linkedin.com/in/lucky-surana-6405292ab" target="_blank" rel="noopener noreferrer" class="social-btn-link in-btn">
+                                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                                </a>
+                                <a href="https://github.com/luckysurana2005" target="_blank" rel="noopener noreferrer" class="social-btn-link gh-btn">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-container">
+                        <form id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" required placeholder="e.g. John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Your Email</label>
+                                    <input type="email" id="form-email" required placeholder="e.g. john@company.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" required placeholder="e.g. Job Opportunity / Collaboration">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" required placeholder="Write your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span class="submit-text">Send Message</span>
+                                <span class="submit-icon"><i class="fa-solid fa-paper-plane"></i></span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p class="copyright">&copy; 2026 Lucky Surana. All rights reserved. Engineered with HTML, Vanilla CSS & JS.</p>
+            <div class="footer-links">
+                <a href="#hero">Back to Top</a>
+                <a href="https://github.com/luckysurana2005" target="_blank" rel="noopener noreferrer">Codebase</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Toast Notifications Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
